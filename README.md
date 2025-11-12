@@ -1,6 +1,28 @@
-# Getting Started with Create React App
+# Patient Portal - React TypeScript Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive patient management dashboard built with React, TypeScript, and modern web technologies. This application demonstrates advanced frontend development skills, state management, and system architecture design.
+
+## 🚀 Features
+
+### Frontend Components
+
+- ✅ **Patient List Component**: Responsive grid layout with search and filtering
+- ✅ **Dynamic Search**: Real-time patient filtering by name, email, phone, or MRN
+- ✅ **Gender Filtering**: Filter patients by gender with dropdown selection
+- ✅ **Pagination**: Efficient pagination for large patient datasets
+- ✅ **Loading States**: Elegant loading indicators and error handling
+- ✅ **Add Patient Form**: Comprehensive form with validation and error handling
+- ✅ **Type Safety**: Full TypeScript implementation with strict types
+- ✅ **Performance Optimization**: React.memo, useMemo, useCallback implementations
+
+### Technical Implementation
+
+- ✅ **React 18** with TypeScript for type-safe development
+- ✅ **Tailwind CSS** for responsive, utility-first styling
+- ✅ **Apollo Client** setup for GraphQL data management
+- ✅ **React Hook Form** with Yup validation for form handling
+- ✅ **Custom Hooks** for performance optimization and reusable logic
+- ✅ **Mock GraphQL** implementation for demonstration purposes
 
 ## Available Scripts
 
@@ -8,39 +30,34 @@ In the project directory, you can run:
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Runs the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner in interactive watch mode.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Builds the app for production to the `build` folder with optimizations.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📊 System Design
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### High-Level Architecture
 
-### `npm run eject`
+The project includes a comprehensive system design document (`docs/SYSTEM_DESIGN.md`) covering:
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+- **Microservices Architecture**: Scalable service design for telehealth platform
+- **Security & Compliance**: HIPAA compliance strategies
+- **Database Design**: PostgreSQL with sharding strategies
+- **Scalability**: Supporting 100,000+ concurrent users
+- **Infrastructure**: AWS-based cloud architecture
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Key Features Implemented
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+1. **Patient Management**: CRUD operations with full type safety
+2. **Advanced Filtering**: Real-time search and filtering capabilities
+3. **Form Validation**: Comprehensive validation with Yup schema
+4. **Performance Optimization**: React.memo, useMemo, useCallback
+5. **Responsive Design**: Mobile-first approach with Tailwind CSS
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+This project demonstrates modern React development practices, TypeScript implementation, and comprehensive system architecture design.
